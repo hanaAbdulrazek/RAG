@@ -11,9 +11,9 @@ db = FAISS.load_local(
     allow_dangerous_deserialization=True
 )
 
-query = "What is the difference between stateless and contextual agents in agentic systems?"
+query = "Why is human-in-the-loop review important in agentic systems?"
 
-results = db.similarity_search_with_score(query, k=3)
+results = db.similarity_search_with_score(query, k=5)
 
 for r in results:
     print(r[0].page_content)
